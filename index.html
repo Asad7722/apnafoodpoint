@@ -1,0 +1,378 @@
+<!doctype html>
+<!--
+  ==========================================================================
+  APNA FOOD POINT WEBSITE: QUICK EDIT GUIDE (no coding needed)
+  --------------------------------------------------------------------------
+  Search this file (Ctrl+F) for these words and replace them:
+
+    EDIT-PRICE     4 menu prices. Change "Rs ___" to the real price, e.g. "Rs 450".
+    EDIT-HOURS     Opening hours table. Replace "__:__" with real times.
+    EDIT-LANDMARK  Nearby landmark line in the Location section.
+    EDIT-DELIVERY  Delivery area line.
+    EDIT-FACEBOOK  Facebook page link (footer).
+    EDIT-REVIEW    "Leave us a Google review" link (footer).
+    EDIT-DOMAIN    Your website address, once you have one (3 places in <head>
+                   plus 2 in the schema block).
+    EDIT-PHOTO     Photo slots. See images/README.md for what to shoot.
+
+  After editing, delete the class="ph" from that element so the dashed
+  "placeholder" box disappears.
+
+  Same name, address and phone as Google + Facebook. Keep them identical.
+  ==========================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apna Food Point | Shawarma &amp; Zinger Burger in Gujranwala</title>
+  <meta name="description" content="Hot shawarma, zinger burger, shami burger and fries on Ferozwala Road, Gujranwala. Dine-in, takeaway and home delivery. Order on WhatsApp.">
+  <meta name="theme-color" content="#B3121F">
+
+  <!-- EDIT-DOMAIN: replace https://asad7722.github.io/apnafoodpoint with your real website address -->
+  <link rel="canonical" href="https://asad7722.github.io/apnafoodpoint/">
+
+  <!-- Favicon slot: replace images/favicon.svg with your logo when ready -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Link previews (WhatsApp / Facebook / X) -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Apna Food Point">
+  <meta property="og:title" content="Apna Food Point | Shawarma &amp; Zinger Burger in Gujranwala">
+  <meta property="og:description" content="Garma garam shawarma, zinger and shami burgers and fries on Ferozwala Road, Gujranwala. Order on WhatsApp: 0346-4228442.">
+  <meta property="og:url" content="https://asad7722.github.io/apnafoodpoint/"><!-- EDIT-DOMAIN -->
+  <meta property="og:image" content="https://asad7722.github.io/apnafoodpoint/images/og-cover.jpg"><!-- EDIT-DOMAIN + EDIT-PHOTO (1200x630) -->
+  <meta property="og:locale" content="en_PK">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apna Food Point | Shawarma &amp; Zinger Burger in Gujranwala">
+  <meta name="twitter:description" content="Hot shawarma, zinger burger, shami burger and fries on Ferozwala Road, Gujranwala. Order on WhatsApp.">
+  <meta name="twitter:image" content="https://asad7722.github.io/apnafoodpoint/images/og-cover.jpg">
+
+  <!-- One font family only, loaded fast -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured data for Google. No ratings or reviews on purpose (only add real, verified data).
+       Add "openingHoursSpecification" only after real hours are known (see README.md). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://asad7722.github.io/apnafoodpoint/#restaurant",
+    "name": "Apna Food Point",
+    "url": "https://asad7722.github.io/apnafoodpoint/",
+    "telephone": "+923464228442",
+    "email": "apnafoodpoint3@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ferozwala Road",
+      "addressLocality": "Gujranwala",
+      "addressRegion": "Punjab",
+      "addressCountry": "PK"
+    },
+    "hasMap": "https://share.google/HupiA6sU5eJEVq2jx",
+    "servesCuisine": ["Fast Food", "Middle Eastern", "Burgers"],
+    "priceRange": "Rs",
+    "hasMenu": "https://asad7722.github.io/apnafoodpoint/#menu",
+    "acceptsReservations": false
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#menu">Skip to menu</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="topbar">
+    <div class="wrap topbar__in">
+      <a class="brand" href="#top" aria-label="Apna Food Point, home">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__name">Apna Food Point</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#services">Services</a>
+        <a href="#location">Location</a>
+        <a href="#hours">Hours</a>
+      </nav>
+      <a class="topbar__call" href="tel:+923464228442">0346-4228442</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__stripes" aria-hidden="true"></div>
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Ferozwala Road, Gujranwala</p>
+          <p class="hero__brand">Apna Food Point</p>
+          <h1 id="hero-title" class="hero__title">
+            Garma garam shawarma &amp; crunchy zinger burgers in <span class="hl">Gujranwala</span>.
+          </h1>
+          <p class="hero__sub">
+            Shawarma, zinger burger, shami burger and fries, made when you order.
+            Eat with us, take it away, or get it delivered home. One WhatsApp message is all it takes.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%20Apna%20Food%20Point%20se%20order%20karna%20hai.">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+              Order on WhatsApp
+            </a>
+            <a class="btn btn--call" href="tel:+923464228442">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>
+              Call Now
+            </a>
+          </div>
+          <p class="hero__urdu">Abhi order karein: <a href="tel:+923464228442">0346-4228442</a></p>
+        </div>
+
+        <!-- Decorative "order ticket". Replace with a real hero photo later (EDIT-PHOTO: images/hero.jpg) -->
+        <div class="ticket" aria-hidden="true">
+          <div class="ticket__head">ORDER #001 &middot; APNA FOOD POINT</div>
+          <ul class="ticket__list">
+            <li><span>Shawarma</span><span>x1</span></li>
+            <li><span>Zinger Burger</span><span>x1</span></li>
+            <li><span>Shami Burger</span><span>x1</span></li>
+            <li><span>Fries</span><span>x1</span></li>
+          </ul>
+          <div class="ticket__foot">Garma garam &middot; Ready</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="section menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">The menu</p>
+          <h2 id="menu-title">Our menu in Gujranwala</h2>
+          <p class="lede">Four favourites, done properly. Tap <strong>Order</strong> on any item and WhatsApp opens with your message ready to send.</p>
+        </header>
+
+        <div class="cards">
+          <!-- ITEM 1: SHAWARMA -->
+          <article class="card">
+            <!-- EDIT-PHOTO: replace this div with <img src="images/shawarma.jpg" alt="Shawarma at Apna Food Point, Gujranwala" width="800" height="600" loading="lazy"> -->
+            <div class="photo-slot ph" role="img" aria-label="Photo of shawarma coming soon">
+              <span class="photo-slot__emoji" aria-hidden="true">🌯</span>
+              <span class="photo-slot__tag">Photo: shawarma</span>
+            </div>
+            <div class="card__body">
+              <h3>Shawarma</h3>
+              <p>Wrapped warm, rolled tight and full of flavour. The easy lunch.</p>
+              <div class="card__foot">
+                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Shawarma -->
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Shawarma%20order%20karna%20hai." aria-label="Order Shawarma on WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM 2: ZINGER BURGER -->
+          <article class="card">
+            <!-- EDIT-PHOTO: <img src="images/zinger-burger.jpg" alt="Zinger burger at Apna Food Point, Gujranwala" width="800" height="600" loading="lazy"> -->
+            <div class="photo-slot photo-slot--red ph" role="img" aria-label="Photo of zinger burger coming soon">
+              <span class="photo-slot__emoji" aria-hidden="true">🍔</span>
+              <span class="photo-slot__tag">Photo: zinger burger</span>
+            </div>
+            <div class="card__body">
+              <h3>Zinger Burger</h3>
+              <p>Crunchy fried chicken fillet in a soft bun. Loud crunch, every bite.</p>
+              <div class="card__foot">
+                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Zinger Burger -->
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Zinger%20Burger%20order%20karna%20hai." aria-label="Order Zinger Burger on WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM 3: SHAMI BURGER -->
+          <article class="card">
+            <!-- EDIT-PHOTO: <img src="images/shami-burger.jpg" alt="Shami burger at Apna Food Point, Gujranwala" width="800" height="600" loading="lazy"> -->
+            <div class="photo-slot ph" role="img" aria-label="Photo of shami burger coming soon">
+              <span class="photo-slot__emoji" aria-hidden="true">🥙</span>
+              <span class="photo-slot__tag">Photo: shami burger</span>
+            </div>
+            <div class="card__body">
+              <h3>Shami Burger</h3>
+              <p>The classic desi burger with a shami kabab. Simple, filling, tasty.</p>
+              <div class="card__foot">
+                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Shami Burger -->
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Shami%20Burger%20order%20karna%20hai." aria-label="Order Shami Burger on WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM 4: FRIES -->
+          <article class="card">
+            <!-- EDIT-PHOTO: <img src="images/fries.jpg" alt="Crispy fries at Apna Food Point, Gujranwala" width="800" height="600" loading="lazy"> -->
+            <div class="photo-slot photo-slot--red ph" role="img" aria-label="Photo of fries coming soon">
+              <span class="photo-slot__emoji" aria-hidden="true">🍟</span>
+              <span class="photo-slot__tag">Photo: fries</span>
+            </div>
+            <div class="card__body">
+              <h3>Fries</h3>
+              <p>Crispy, salted, hot. On their own or next to any burger.</p>
+              <div class="card__foot">
+                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Fries -->
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20plate%20Fries%20order%20karna%20hai." aria-label="Order Fries on WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <ol class="steps" aria-label="How to order">
+          <li><span class="steps__n">1</span> Tap <strong>Order</strong> on what you want.</li>
+          <li><span class="steps__n">2</span> WhatsApp opens. Change the quantity if you like, then send.</li>
+          <li><span class="steps__n">3</span> We reply with the total and when it will be ready.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section why" aria-labelledby="why-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker kicker--light">Why Apna Food Point</p>
+          <h2 id="why-title">Simple food, done right</h2>
+        </header>
+        <ul class="why__grid">
+          <li>
+            <h3>Fresh</h3>
+            <p>Made when you order, not kept waiting under a lamp.</p>
+          </li>
+          <li>
+            <h3>Garma garam</h3>
+            <p>Served hot, straight from the kitchen to your hands.</p>
+          </li>
+          <li>
+            <h3>Affordable</h3>
+            <p>Fair prices for a proper meal. Good for students and families.</p>
+          </li>
+          <li>
+            <h3>Fast delivery</h3>
+            <p>Order on WhatsApp and we bring it to your door.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section services" aria-labelledby="services-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Services</p>
+          <h2 id="services-title">Eat here, take away, or stay home</h2>
+        </header>
+        <div class="svc">
+          <div class="svc__item">
+            <span class="svc__ico" aria-hidden="true">🍽️</span>
+            <h3>Dine-in</h3>
+            <p>Sit down and eat it fresh at our place on Ferozwala Road.</p>
+          </div>
+          <div class="svc__item">
+            <span class="svc__ico" aria-hidden="true">🛍️</span>
+            <h3>Takeaway</h3>
+            <p>Order ahead on WhatsApp and pick it up packed and ready.</p>
+          </div>
+          <div class="svc__item">
+            <span class="svc__ico" aria-hidden="true">🛵</span>
+            <h3>Home Delivery</h3>
+            <p>Hot food delivered to your home.</p>
+            <!-- EDIT-DELIVERY: list the areas you deliver to, then remove class="ph" -->
+            <p class="small ph">Delivery areas: to be confirmed</p>
+            <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Home%20delivery%20ke%20liye%20order%20karna%20hai.%20Mera%20address%3A">Order for delivery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION + HOURS ============ -->
+    <section id="location" class="section location" aria-labelledby="location-title">
+      <div class="wrap loc">
+        <div class="loc__info">
+          <header class="section__head">
+            <p class="kicker">Find us</p>
+            <h2 id="location-title">Apna Food Point, Ferozwala Road, Gujranwala</h2>
+          </header>
+          <address class="addr">
+            <strong>Apna Food Point</strong><br>
+            Ferozwala Road<br>
+            Gujranwala, Punjab, Pakistan<br>
+            <a href="tel:+923464228442">0346-4228442</a>
+          </address>
+          <!-- EDIT-LANDMARK: e.g. "Near [well-known place]", then remove class="ph" -->
+          <p class="small ph">Landmark: to be added</p>
+          <a class="btn btn--dark" href="https://share.google/HupiA6sU5eJEVq2jx" target="_blank" rel="noopener">Get directions</a>
+
+          <div id="hours" class="hours">
+            <h3>Opening hours</h3>
+            <!-- EDIT-HOURS: replace every __:__ with real times (e.g. 12:00 pm to 1:00 am), then remove class="ph" from the table -->
+            <table class="hours__table ph">
+              <caption class="sr-only">Opening hours</caption>
+              <tbody>
+                <tr><th scope="row">Monday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Tuesday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Wednesday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Thursday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Friday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Saturday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Sunday</th><td>__:__ to __:__</td></tr>
+              </tbody>
+            </table>
+            <p class="small">Ramadan and Eid timings may change. WhatsApp us to check.</p>
+          </div>
+        </div>
+
+        <div class="loc__map">
+          <iframe
+            title="Map showing Apna Food Point on Ferozwala Road, Gujranwala"
+            src="https://www.google.com/maps?q=Apna+Food+Point+Ferozwala+Road+Gujranwala&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final" aria-labelledby="final-title">
+      <div class="wrap final__in">
+        <h2 id="final-title">Bhook lagi hai? Order in one message.</h2>
+        <div class="cta-row">
+          <a class="btn btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%20Apna%20Food%20Point%20se%20order%20karna%20hai.">Order on WhatsApp</a>
+          <a class="btn btn--call btn--onred" href="tel:+923464228442">Call Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div>
+        <p class="footer__brand">Apna Food Point</p>
+        <p>Shawarma, zinger burger, shami burger and fries on Ferozwala Road, Gujranwala, Punjab, Pakistan.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%20Apna%20Food%20Point%20se%20order%20karna%20hai.">WhatsApp: 0346-4228442</a></li>
+        <li><a href="tel:+923464228442">Call: 0346-4228442</a></li>
+        <li><a href="mailto:apnafoodpoint3@gmail.com">apnafoodpoint3@gmail.com</a></li>
+        <!-- EDIT-FACEBOOK: change to <a href="https://www.facebook.com/YOUR-PAGE" target="_blank" rel="noopener">Facebook</a> -->
+        <li><span class="ph">Facebook: link to be added</span></li>
+        <!-- EDIT-REVIEW: change to <a href="YOUR-GOOGLE-REVIEW-LINK" target="_blank" rel="noopener">Leave us a Google review</a>
+             (Google Business Profile > "Ask for reviews" > copy link) -->
+        <li><span class="ph">Leave us a Google review: link to be added</span></li>
+      </ul>
+    </div>
+    <p class="wrap footer__legal">&copy; 2026 Apna Food Point, Gujranwala.</p>
+  </footer>
+
+  <!-- ============ STICKY MOBILE BAR ============ -->
+  <div class="mbar" role="navigation" aria-label="Quick order">
+    <a class="mbar__wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%20Apna%20Food%20Point%20se%20order%20karna%20hai.">WhatsApp Order</a>
+    <a class="mbar__call" href="tel:+923464228442">Call Now</a>
+  </div>
+</body>
+</html>
