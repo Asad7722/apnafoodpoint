@@ -5,8 +5,8 @@
   --------------------------------------------------------------------------
   Search this file (Ctrl+F) for these words and replace them:
 
-    EDIT-PRICE     4 menu prices. Change "Rs ___" to the real price, e.g. "Rs 450".
-    EDIT-HOURS     Opening hours table. Replace "__:__" with real times.
+    EDIT-PRICE     Menu prices (filled in Dec 2026). Change the "Rs" numbers when prices change.
+    EDIT-HOURS     Opening hours (12 pm to 12 am daily, set Dec 2026). Also update openingHoursSpecification in the schema.
     EDIT-LANDMARK  Nearby landmark line in the Location section.
     EDIT-DELIVERY  Delivery area line.
     EDIT-FACEBOOK  Facebook page link (footer).
@@ -75,9 +75,15 @@
     },
     "hasMap": "https://share.google/HupiA6sU5eJEVq2jx",
     "servesCuisine": ["Fast Food", "Middle Eastern", "Burgers"],
-    "priceRange": "Rs",
+    "priceRange": "Rs 150 - Rs 450",
     "hasMenu": "https://asad7722.github.io/apnafoodpoint/#menu",
-    "acceptsReservations": false
+    "acceptsReservations": false,
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "12:00",
+      "closes": "23:59"
+    }]
   }
   </script>
 </head>
@@ -163,9 +169,12 @@
             <div class="card__body">
               <h3>Shawarma</h3>
               <p>Wrapped warm, rolled tight and full of flavour. The easy lunch.</p>
+              <ul class="sizes" aria-label="Shawarma sizes and prices"><!-- EDIT-PRICE: Shawarma -->
+                <li><span>Small</span><span class="price">Rs 150</span></li>
+                <li><span>Big</span><span class="price">Rs 200</span></li>
+              </ul>
               <div class="card__foot">
-                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Shawarma -->
-                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Shawarma%20order%20karna%20hai." aria-label="Order Shawarma on WhatsApp">Order</a>
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Shawarma%20(Small%20%2F%20Big)%20order%20karna%20hai." aria-label="Order Shawarma on WhatsApp">Order</a>
               </div>
             </div>
           </article>
@@ -181,7 +190,7 @@
               <h3>Zinger Burger</h3>
               <p>Crunchy fried chicken fillet in a soft bun. Loud crunch, every bite.</p>
               <div class="card__foot">
-                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Zinger Burger -->
+                <span class="price">Rs 280</span><!-- EDIT-PRICE: Zinger Burger -->
                 <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Zinger%20Burger%20order%20karna%20hai." aria-label="Order Zinger Burger on WhatsApp">Order</a>
               </div>
             </div>
@@ -198,7 +207,7 @@
               <h3>Shami Burger</h3>
               <p>The classic desi burger with a shami kabab. Simple, filling, tasty.</p>
               <div class="card__foot">
-                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Shami Burger -->
+                <span class="price">Rs 160</span><!-- EDIT-PRICE: Shami Burger -->
                 <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Shami%20Burger%20order%20karna%20hai." aria-label="Order Shami Burger on WhatsApp">Order</a>
               </div>
             </div>
@@ -214,9 +223,29 @@
             <div class="card__body">
               <h3>Fries</h3>
               <p>Crispy, salted, hot. On their own or next to any burger.</p>
+              <ul class="sizes" aria-label="Fries sizes and prices"><!-- EDIT-PRICE: Fries -->
+                <li><span>Medium</span><span class="price">Rs 150</span></li>
+                <li><span>Full</span><span class="price">Rs 200</span></li>
+              </ul>
               <div class="card__foot">
-                <span class="price ph">Rs ___</span><!-- EDIT-PRICE: Fries -->
-                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20plate%20Fries%20order%20karna%20hai." aria-label="Order Fries on WhatsApp">Order</a>
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20plate%20Fries%20(Medium%20%2F%20Full)%20order%20karna%20hai." aria-label="Order Fries on WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ITEM 5: OPEN SHAWARMA -->
+          <article class="card">
+            <!-- EDIT-PHOTO: <img src="images/open-shawarma.jpg" alt="Open shawarma at Apna Food Point, Gujranwala" width="800" height="600" loading="lazy"> -->
+            <div class="photo-slot ph" role="img" aria-label="Photo of open shawarma coming soon">
+              <span class="photo-slot__emoji" aria-hidden="true">🍽️</span>
+              <span class="photo-slot__tag">Photo: open shawarma</span>
+            </div>
+            <div class="card__body">
+              <h3>Open Shawarma</h3>
+              <p>Shawarma served open on a plate instead of rolled. A proper full meal.</p>
+              <div class="card__foot">
+                <span class="price">Rs 450</span><!-- EDIT-PRICE: Open Shawarma -->
+                <a class="btn btn--sm btn--wa" href="https://wa.me/923464228442?text=Assalam%20o%20Alaikum!%20Mujhe%201%20Open%20Shawarma%20order%20karna%20hai." aria-label="Order Open Shawarma on WhatsApp">Order</a>
               </div>
             </div>
           </article>
@@ -308,17 +337,17 @@
 
           <div id="hours" class="hours">
             <h3>Opening hours</h3>
-            <!-- EDIT-HOURS: replace every __:__ with real times (e.g. 12:00 pm to 1:00 am), then remove class="ph" from the table -->
-            <table class="hours__table ph">
+            <!-- EDIT-HOURS: daily 12 noon to 12 midnight (set Dec 2026). Keep openingHoursSpecification in the schema in sync. -->
+            <table class="hours__table">
               <caption class="sr-only">Opening hours</caption>
               <tbody>
-                <tr><th scope="row">Monday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Tuesday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Wednesday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Thursday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Friday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Saturday</th><td>__:__ to __:__</td></tr>
-                <tr><th scope="row">Sunday</th><td>__:__ to __:__</td></tr>
+                <tr><th scope="row">Monday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Tuesday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Wednesday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Thursday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Friday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Saturday</th><td>12 noon to 12 midnight</td></tr>
+                <tr><th scope="row">Sunday</th><td>12 noon to 12 midnight</td></tr>
               </tbody>
             </table>
             <p class="small">Ramadan and Eid timings may change. WhatsApp us to check.</p>

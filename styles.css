@@ -232,6 +232,10 @@ p { margin: 0 0 1em; }
 .card__body p { color: var(--char-2); }
 .card__foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .price { font-size: 1.35rem; font-weight: 800; color: var(--red); }
+.sizes { list-style: none; margin: 4px 0 14px; padding: 0; }
+.sizes li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--char-2); font-weight: 600; }
+.sizes li:last-child { border-bottom: 0; }
+.sizes .price { font-size: 1.15rem; }
 
 .steps {
   list-style: none; margin: 36px 0 0; padding: 0;
